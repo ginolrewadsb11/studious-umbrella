@@ -3,15 +3,9 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HsfCfh7ogQm9iaVZQTiDigJQgTHV4ZW1ib3VyZwrimqEgMTAg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
+#announce: base64:8J+HsfCfh7ogQm9iaVZQTiDigJQgTHV4ZW1ib3VyZwrimqEgNCDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-vless://8da0029e-6ff3-1b61-8b4d-120432cc6414@eu90.cdn77.icu:443?security=reality&encryption=none&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&headerType=&type=tcp&sni=eu64.cdn77.icu&sid=1ed136481e0ede74&fp=ios#🇱🇺 Luxembourg | M247 Europe 1
-vless://8da0029e-6ff3-1b61-8b4d-120432cc6414@eu90.cdn77.icu:443?security=reality&encryption=none&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&headerType=&type=tcp&sni=eu64.cdn77.icu&sid=1ed136481e0ede74&fp=safari#🇱🇺 Luxembourg | M247 Europe 2
-vless://8da0029e-6ff3-1b61-8b4d-120432cc6414@eu90.cdn77.icu:443?security=reality&encryption=none&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&headerType=&type=tcp&sni=eu64.cdn77.icu&sid=1ed136481e0ede74&fp=edge#🇱🇺 Luxembourg | M247 Europe 3
-vless://8da0029e-6ff3-1b61-8b4d-120432cc6414@eu90.cdn77.icu:443?security=reality&encryption=none&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&headerType=&type=tcp&sni=eu64.cdn77.icu&sid=1ed136481e0ede74&fp=safari#🇱🇺 Luxembourg | M247 Europe 4
-vless://8da0029e-6ff3-1b61-8b4d-120432cc6414@eu90.cdn77.icu:443?type=raw&security=reality&fp=edge&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&sni=eu64.cdn77.icu#🇱🇺 Luxembourg | M247 Europe 5
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=qq&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#🇱🇺 Luxembourg | Realcloud OU 1
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=qq&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#🇱🇺 Luxembourg | Realcloud OU 2
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&encryption=none&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&headerType=none&fp=qq&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=7f1e29593aa94ad1#🇱🇺 Luxembourg | Realcloud OU 3
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=qq&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#🇱🇺 Luxembourg | Realcloud OU 4
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=qq&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#🇱🇺 Luxembourg | Realcloud OU 5
+vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@5.252.26.141:443?flow=xtls-rprx-vision&security=reality&sni=wargaming.net&fp=firefox&pbk=HuZZ87NzDQOGG3y3uvvEI-CVssXarfLE1x52DR2gNDU&sid=47627d90f0ae48eb#🇱🇺 Luxembourg | G-Core Labs S.A. 1
+vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@5.252.26.141:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=HuZZ87NzDQOGG3y3uvvEI-CVssXarfLE1x52DR2gNDU&sid=47627d90f0ae48eb&sni=wargaming.net#🇱🇺 Luxembourg | G-Core Labs S.A. 2
+vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@5.252.26.141:443?flow=xtls-rprx-vision&security=reality&sni=wargaming.net&fp=firefox&pbk=HuZZ87NzDQOGG3y3uvvEI-CVssXarfLE1x52DR2gNDU&sid=47627d90f0ae48eb#🇱🇺 Luxembourg | G-Core Labs S.A. 3
+vless://12755d63-ea77-4c60-ad26-0d83ae7a2fed@5.252.26.141:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=HuZZ87NzDQOGG3y3uvvEI-CVssXarfLE1x52DR2gNDU&sid=47627d90f0ae48eb&sni=wargaming.net#🇱🇺 Luxembourg | G-Core Labs S.A. 4
