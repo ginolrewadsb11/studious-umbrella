@@ -3,13 +3,16 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HsPCfh78gQm9iaVZQTiDigJQgS2F6YWtoc3RhbgrimqEgOCDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
+#announce: base64:8J+HsPCfh78gQm9iaVZQTiDigJQgS2F6YWtoc3RhbgrimqEgMTEg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
 
-vless://5ee21f73-1ff0-4fa0-b286-ec55a66ea7ae@kz.moordox.com:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=kz.moordox.com&pbk=Q9clNkTJFr_0gAjS5KoCl-IiKKtnzptSeVaGfhyi5Ek&sid=38bfe19858b533a4&fp=firefox#🇰🇿 Kazakhstan | JSC Kazakhtelecom 1
-vless://2424febb-43cb-488d-bdd1-401e923c8e48@38.107.234.57:8443/?type=ws&encryption=none&path=%2Fvless%2F&security=tls&sni=3h-kazakhstan1.09vpn.com#🇰🇿 Kazakhstan | Newserverlife 1
-vless://24d93028-ed3c-0002-9cf7-b10c0270c956@edgequote.comparecarprices.org:443?type=ws&headerType=none&security=tls&encryption=none&sni=edgequote.comparecarprices.org&fp=firefox&path=%2Fmedia%2Fws%2F#🇰🇿 Kazakhstan | PE Fedinyak Sergey Vya... 1
-vless://b573cefb-7bc7-4a42-b407-b8b534e66773@109.248.170.119:13447/?type=tcp&encryption=none&flow=&sni=yahoo.com&fp=firefox&security=reality&pbk=_0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE&sid=83#🇰🇿 Kazakhstan | PE Fedinyak Sergey Vya... 2
-vless://b573cefb-7bc7-4a42-b407-b8b534e66773@109.248.170.119:13447?security=reality&type=tcp&packetEncoding=xudp&sni=yahoo.com&fp=chrome&sid=83&pbk=_0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE#🇰🇿 Kazakhstan | PE Fedinyak Sergey Vya... 3
-vless://b573cefb-7bc7-4a42-b407-b8b534e66773@109.248.170.119:13447?security=reality&encryption=none&pbk=_0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE&headerType=none&fp=chrome&type=tcp&sni=yahoo.com&sid=83#🇰🇿 Kazakhstan | PE Fedinyak Sergey Vya... 4
-vless://4a898b68-24d5-45bf-9fc2-6f695dd57985@144.31.90.241:8445?type=tcp&headerType=none&security=reality&encryption=none&sni=portal.gifmems.com&fp=qq&pbk=32eua16pKE179lLHv-VNZGrX287qQFMXA3n0VgEzNTQ&sid=b3a633bc754b648d&flow=xtls-rprx-vision#🇰🇿 Kazakhstan | PS Internet Company LLP 1
-vless://4a898b68-24d5-45bf-9fc2-6f695dd57985@144.31.90.241:8445?type=tcp&headerType=none&security=reality&encryption=none&sni=portal.gifmems.com&fp=qq&pbk=32eua16pKE179lLHv-VNZGrX287qQFMXA3n0VgEzNTQ&sid=b3a633bc754b648d&flow=xtls-rprx-vision#🇰🇿 Kazakhstan | PS Internet Company LLP 2
+vless://2424febb-43cb-488d-bdd1-401e923c8e48@38.107.234.57:8443?encryption=none&security=tls&sni=3h-kazakhstan1.09vpn.com&type=ws&path=/vless/&packetEncoding=xudp#🇰🇿 Kazakhstan | Newserverlife 1
+vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?encryption=none&security=tls&sni=3h-kazakhstan1.09vpn.com&fp=chrome&type=ws&path=/vless/&packetEncoding=xudp#🇰🇿 Kazakhstan | Newserverlife 2
+vless://c9b1161c-d30c-0002-821e-9e42942b45db@91.219.23.76:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=cataloguebroker.comparecarprices.org&type=ws#🇰🇿 Kazakhstan | PE Fedinyak Sergey Vya... 1
+vless://b573cefb-7bc7-4a42-b407-b8b534e66773@109.248.170.119:13447?security=reality&type=tcp&packetEncoding=xudp&sni=yahoo.com&fp=chrome&sid=83&pbk=_0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE#🇰🇿 Kazakhstan | PE Fedinyak Sergey Vya... 2
+vless://b573cefb-7bc7-4a42-b407-b8b534e66773@109.248.170.119:13447?security=reality&type=tcp&packetEncoding=xudp&sni=yahoo.com&fp=firefox&sid=83&pbk=_0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE&encryption=none#🇰🇿 Kazakhstan | PE Fedinyak Sergey Vya... 3
+vless://b573cefb-7bc7-4a42-b407-b8b534e66773@109.248.170.119:13447/?type=tcp&encryption=none&flow=&sni=yahoo.com&fp=firefox&security=reality&pbk=_0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE&sid=83#🇰🇿 Kazakhstan | PE Fedinyak Sergey Vya... 4
+vless://b573cefb-7bc7-4a42-b407-b8b534e66773@109.248.170.119:13447?security=reality&encryption=none&pbk=_0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE&headerType=none&fp=chrome&type=tcp&sni=yahoo.com&sid=83#🇰🇿 Kazakhstan | PE Fedinyak Sergey Vya... 5
+vless://7961285d-ede4-4548-841f-65cb7ed37bf9@138.16.200.248:443?flow=xtls-rprx-vision&security=reality&sni=kz1.stich.my&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&sid=305321c34191f1f3&fp=edge#🇰🇿 Kazakhstan | VK Tech Kazakhstan LLP 1
+vless://7961285d-ede4-4548-841f-65cb7ed37bf9@138.16.200.248:443?flow=xtls-rprx-vision&security=reality&sni=kz1.stich.my&fp=firefox&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&sid=305321c34191f1f3#🇰🇿 Kazakhstan | VK Tech Kazakhstan LLP 2
+vless://7961285d-ede4-4548-841f-65cb7ed37bf9@138.16.200.248:443?flow=xtls-rprx-vision&security=reality&sni=kz1.stich.my&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&sid=305321c34191f1f3&fp=edge#🇰🇿 Kazakhstan | VK Tech Kazakhstan LLP 3
+vless://7961285d-ede4-4548-841f-65cb7ed37bf9@138.16.200.248:443?flow=xtls-rprx-vision&security=reality&sni=kz1.stich.my&pbk=Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU&sid=305321c34191f1f3&fp=ios#🇰🇿 Kazakhstan | VK Tech Kazakhstan LLP 4
