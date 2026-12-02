@@ -3,11 +3,21 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+Hp/Cfh6ogQm9iaVZQTiDigJQgQmVsZ2l1bQrimqEgNiDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
+#announce: base64:8J+Hp/Cfh6ogQm9iaVZQTiDigJQgQmVsZ2l1bQrimqEgMTYg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
 
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=qq&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#🇧🇪 Belgium | M247 Europe SRL 1
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=qq&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#🇧🇪 Belgium | M247 Europe SRL 2
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=qq&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#🇧🇪 Belgium | M247 Europe SRL 3
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=qq&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#🇧🇪 Belgium | M247 Europe SRL 4
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=qq&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#🇧🇪 Belgium | M247 Europe SRL 5
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.bing.com&fp=qq&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&sid=7f1e29593aa94ad1&type=tcp&headerType=none#🇧🇪 Belgium | M247 Europe SRL 6
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.197:8443?encryption=none&security=tls&serviceName=a66a7ab7623a8868&sni=fern-quarry.cdn.cachefleet.com&type=grpc&fp=safari#🇧🇪 Belgium | VERIXI SA 1
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.185:443?encryption=none&security=tls&serviceName=a66a7ab7623a8868&sni=fern-quarry.cdn.cachefleet.com&type=grpc&fp=ios#🇧🇪 Belgium | VERIXI SA 2
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.185:443?encryption=none&security=tls&serviceName=a66a7ab7623a8868&sni=fern-quarry.cdn.cachefleet.com&type=grpc&fp=edge#🇧🇪 Belgium | VERIXI SA 3
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.75:443?encryption=none&security=tls&serviceName=a66a7ab7623a8868&sni=juniper-flats.cdn.cachefleet.com&type=grpc&fp=safari#🇧🇪 Belgium | VERIXI SA 4
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.75:443?encryption=none&security=tls&serviceName=a66a7ab7623a8868&sni=juniper-flats.cdn.cachefleet.com&type=grpc&fp=edge#🇧🇪 Belgium | VERIXI SA 5
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.75:443?encryption=none&security=tls&serviceName=a66a7ab7623a8868&sni=juniper-flats.cdn.cachefleet.com&type=grpc&fp=firefox#🇧🇪 Belgium | VERIXI SA 6
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.197:8443?encryption=none&security=tls&serviceName=a66a7ab7623a8868&sni=fern-quarry.cdn.cachefleet.com&type=grpc&fp=ios#🇧🇪 Belgium | VERIXI SA 7
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.78:8443?encryption=none&security=tls&serviceName=a66a7ab7623a8868&sni=juniper-flats.cdn.cachefleet.com&type=grpc&fp=firefox#🇧🇪 Belgium | VERIXI SA 8
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.75:443?encryption=none&security=tls&serviceName=a66a7ab7623a8868&sni=juniper-flats.cdn.cachefleet.com&type=grpc&fp=ios#🇧🇪 Belgium | VERIXI SA 9
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.78:8443?encryption=none&security=tls&serviceName=a66a7ab7623a8868&sni=juniper-flats.cdn.cachefleet.com&type=grpc&fp=edge#🇧🇪 Belgium | VERIXI SA 10
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.197:8443?encryption=none&security=tls&serviceName=a66a7ab7623a8868&sni=fern-quarry.cdn.cachefleet.com&type=grpc&fp=firefox#🇧🇪 Belgium | VERIXI SA 11
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.78:8443?encryption=none&security=tls&serviceName=a66a7ab7623a8868&sni=juniper-flats.cdn.cachefleet.com&type=grpc&fp=ios#🇧🇪 Belgium | VERIXI SA 12
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.197:8443?encryption=none&security=tls&serviceName=a66a7ab7623a8868&sni=fern-quarry.cdn.cachefleet.com&type=grpc&fp=edge#🇧🇪 Belgium | VERIXI SA 13
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.185:443?encryption=none&security=tls&serviceName=a66a7ab7623a8868&sni=fern-quarry.cdn.cachefleet.com&type=grpc&fp=safari#🇧🇪 Belgium | VERIXI SA 14
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.185:443?encryption=none&security=tls&serviceName=a66a7ab7623a8868&sni=fern-quarry.cdn.cachefleet.com&type=grpc&fp=firefox#🇧🇪 Belgium | VERIXI SA 15
+vless://645710cd-317d-420b-bb07-db6620cc65d0@109.69.218.78:8443?encryption=none&security=tls&serviceName=a66a7ab7623a8868&sni=juniper-flats.cdn.cachefleet.com&type=grpc&fp=safari#🇧🇪 Belgium | VERIXI SA 16
