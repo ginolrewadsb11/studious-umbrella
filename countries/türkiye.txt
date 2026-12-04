@@ -3,12 +3,6 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HufCfh7cgQm9iaVZQTiDigJQgVMO8cmtpeWUK4pqhIDcg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
+#announce: base64:8J+HufCfh7cgQm9iaVZQTiDigJQgVMO8cmtpeWUK4pqhIDEg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
 
-vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@147.45.66.47:8443?security=reality&sni=ftp.debian.org&fp=qq&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM&type=grpc&serviceName=ftp.debian.org&packetEncoding=xudp&encryption=none#🇹🇷 Türkiye | Global Connectivity So... 1
-vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@tur.fastdbn.com:8443?encryption=none&type=grpc&security=reality&sni=ftp.debian.org&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM&fp=qq&serviceName=ftp.debian.org#🇹🇷 Türkiye | Global Connectivity So... 2
-vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@tur.fastdbn.com:8443?encryption=none&type=grpc&security=reality&sni=ftp.debian.org&pbk=12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM&fp=qq&serviceName=ftp.debian.org#🇹🇷 Türkiye | Global Connectivity So... 3
-vless://d63b4d0c-dbec-403a-8597-8b4ab557337d@188.132.174.62:42238?encryption=none&type=ws&path=/websocket&packetEncoding=xudp#🇹🇷 Türkiye | Netlen Internet Hizmet... 1
-vless://e45aa4c8-cda6-41a3-b153-634051691463@tr2.h1cloud.net:25522?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=s-25522.tr2.h1clayd.click&pbk=a6UYoS3AjJKyb7KgH8i31c3neBnf479I_sJgAeYTtFQ&sid=a3e7727c4b88210b&fp=firefox&spx=%2F043f8f19b1aa1dd#🇹🇷 Türkiye | Netlen Internet Hizmet... 2
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsWlp6Zm8xbXFIN1BxbmxvQW9nZGkyWEJobGdpb2ZNeQ==@tr.subscriptionservice.ir:2089#🇹🇷 Türkiye | YottaSrc 1
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpieGF0RnYwV1ZXNTlIZ0RuWjJpSkdNSGRYYXd6VC1GSA@tr.subscriptionservice.ir:2089#🇹🇷 Türkiye | YottaSrc 2
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpCbktEWXJWV2tHbmt6dFZmamFlRnQ4VkdqQ1YyMjM4Wg@trtn.fusetea.ir:4050#🇹🇷 Türkiye | YottaSrc 1
