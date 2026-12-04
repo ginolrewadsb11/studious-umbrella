@@ -3,10 +3,9 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HsPCfh78gQm9iaVZQTiDigJQgS2F6YWtoc3RhbgrimqEgNSDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
+#announce: base64:8J+HsPCfh78gQm9iaVZQTiDigJQgS2F6YWtoc3RhbgrimqEgNCDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-vless://2424febb-43cb-488d-bdd1-401e923c8e48@38.107.234.57:8443?fp=firefox&host=3h-kazakhstan1.09vpn.com&path=%2Fvless%2F&security=tls&sni=3h-kazakhstan1.09vpn.com&type=ws&encryption=none#🇰🇿 Kazakhstan | Newserverlife 1
-vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=%2Fvless%2F&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=3h-kazakhstan1.09vpn.com#🇰🇿 Kazakhstan | Newserverlife 2
-vless://02d3da11-b621-4b38-8af5-4b83117cd713@94.247.133.189:443?flow=xtls-rprx-vision&security=reality&sni=c3h82xhny.denditop.site&fp=firefox&pbk=TV1_HquAAEYsQoT8IAKif3DOCpxb0omm7hXzVG0_H20&sid=c36a92e068&encryption=none&type=tcp#🇰🇿 Kazakhstan | PS Internet Company LLP 1
-vless://02d3da11-b621-4b38-8af5-4b83117cd713@c3h82xhny.denditop.site:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=c3h82xhny.denditop.site&fp=firefox&pbk=TV1_HquAAEYsQoT8IAKif3DOCpxb0omm7hXzVG0_H20&sid=c36a92e068&type=tcp&headerType=none#🇰🇿 Kazakhstan | PS Internet Company LLP 2
-vless://02d3da11-b621-4b38-8af5-4b83117cd713@c3h82xhny.denditop.site:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=c3h82xhny.denditop.site&fp=firefox&pbk=TV1_HquAAEYsQoT8IAKif3DOCpxb0omm7hXzVG0_H20&sid=c36a92e068&type=tcp&headerType=none#🇰🇿 Kazakhstan | PS Internet Company LLP 3
+vless://5d96194f-8dc3-4302-a135-fd5529dbf8cd@217.180.0.13:8443?security=reality&flow=xtls-rprx-vision&fp=safari&pbk=T7w87FFI7Dp760W_YV7Knk2AE8vzzMkyf8DVHaTOJUw&sid=2a32eee322ae3111&sni=kz.fast-brooklyn.ru#🇰🇿 Kazakhstan | ITGLOBAL.COM KZ LLP 1
+vless://9d05a16d-d605-4302-8579-0caee1501f3f@176.100.42.57:443?flow=xtls-rprx-vision&security=tls&sni=mosaic.keldari.online&alpn=h2%2Chttp%2F1.1&fp=firefox&encryption=none&type=tcp#🇰🇿 Kazakhstan | JSC Transtelecom 1
+vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=%2Fvless%2F&security=tls&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=3h-kazakhstan1.09vpn.com#🇰🇿 Kazakhstan | Newserverlife 1
+vless://10a489a6-c509-0002-8286-6db04c1a3d93@insightfailover.ratethatrestaurant.org:443?encryption=none&type=ws&security=tls&sni=insightfailover.ratethatrestaurant.org&fp=firefox&path=/media/ws/#🇰🇿 Kazakhstan | PE Fedinyak Sergey Vya... 1
