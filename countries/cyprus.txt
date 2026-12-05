@@ -3,12 +3,6 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+MjSBCb2JpVlBOIOKAlCBDeXBydXMK4pqhIDcg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
+#announce: base64:8J+MjSBCb2JpVlBOIOKAlCBDeXBydXMK4pqhIDEg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
 
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.92.143.2:443?encryption=none&flow=xtls-rprx-vision&pbk=tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU&security=reality&sid=6fddab1e1e358290&sni=f309e0t.fi24.h1clayd.shop&type=tcp&fp=edge#🌍 Cyprus | Lvnet LTD 1
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.92.143.2:443?encryption=none&flow=xtls-rprx-vision&pbk=tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU&security=reality&sid=6fddab1e1e358290&sni=f309e0t.fi24.h1clayd.shop&type=tcp&fp=ios#🌍 Cyprus | Lvnet LTD 2
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.92.143.2:443?flow=xtls-rprx-vision&security=reality&sni=f309e0t.fi24.h1clayd.shop&fp=firefox&pbk=tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU&sid=6fddab1e1e358290&encryption=none&type=tcp#🌍 Cyprus | Lvnet LTD 3
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.92.143.2:443?encryption=none&flow=xtls-rprx-vision&pbk=tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU&security=reality&sid=6fddab1e1e358290&sni=f309e0t.fi24.h1clayd.shop&type=tcp&fp=safari#🌍 Cyprus | Lvnet LTD 4
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.92.143.2:443?encryption=none&flow=xtls-rprx-vision&pbk=tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU&security=reality&sid=6fddab1e1e358290&sni=f309e0t.fi24.h1clayd.shop&type=tcp&fp=firefox#🌍 Cyprus | Lvnet LTD 5
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.92.143.2:443?flow=xtls-rprx-vision&security=reality&sni=f309e0t.fi24.h1clayd.shop&fp=firefox&pbk=tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU&sid=6fddab1e1e358290&encryption=none&type=tcp#🌍 Cyprus | Lvnet LTD 6
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.92.143.2:443?encryption=none&flow=xtls-rprx-vision&pbk=tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU&security=reality&sid=6fddab1e1e358290&sni=f309e0t.fi24.h1clayd.shop&type=tcp&fp=edge#🌍 Cyprus | Lvnet LTD 7
+vless://a1de0630-5786-48a0-84f6-dc6f2de10d6d@213.111.177.107:443?allowInsecure=1&sni=vlso5.1d.mom&type=ws&host=vlso5.1d.mom&path=/fp=chrome&security=tls#🌍 Cyprus | Cloudflare, 1
