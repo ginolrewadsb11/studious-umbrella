@@ -3,8 +3,7 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HqPCfh78gQm9iaVZQTiDigJQgQ3plY2hpYQrimqEgMyDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
+#announce: base64:8J+HqPCfh78gQm9iaVZQTiDigJQgQ3plY2hpYQrimqEgMiDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-vless://abf51bb0-d189-457f-b081-efc15a10a45d@187.52.45.179:34812?type=grpc&security=reality&fp=firefox&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&sid=8643513c64b7f35e&sni=cz2.jetstoreapp.ru&mode=gun&serviceName=7acacc2cc9d3#🇨🇿 Czechia | Mastersoft S.R.L. 1
-vless://abf51bb0-d189-457f-b081-efc15a10a45d@187.52.45.179:34812?type=grpc&security=reality&fp=firefox&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&sid=8643513c64b7f35e&sni=cz2.jetstoreapp.ru&mode=gun&serviceName=7acacc2cc9d3#🇨🇿 Czechia | Mastersoft S.R.L. 2
-vless://abf51bb0-d189-457f-b081-efc15a10a45d@187.52.45.179:34812?security=reality&sni=cz2.jetstoreapp.ru&fp=firefox&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&sid=8643513c64b7f35e&type=grpc&serviceName=7acacc2cc9d3&mode=gun&encryption=none#🇨🇿 Czechia | Mastersoft S.R.L. 3
+vless://abf51bb0-d189-457f-b081-efc15a10a45d@187.52.45.179:34812?mode=gun&security=reality&encryption=none&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&fp=chrome&type=grpc&serviceName=7acacc2cc9d3&sni=cz2.jetstoreapp.ru&sid=8643513c64b7f35e#🇨🇿 Czechia | Mastersoft S.R.L. 1
+vless://a449d403-11e5-4378-a215-b9b3c1c4e21d@45.91.54.166:34812?encryption=none&fp=firefox&mode=gun&pbk=3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU&security=reality&serviceName=7acacc2cc9d3&sid=8643513c64b7f35e&sni=cz2.jetstoreapp.ru&type=grpc#🇨🇿 Czechia | Mastersoft S.R.L. 2
