@@ -3,11 +3,7 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+MjSBCb2JpVlBOIOKAlCBOb3J0aCBNYWNlZG9uaWEK4pqhIDYg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
+#announce: base64:8J+MjSBCb2JpVlBOIOKAlCBOb3J0aCBNYWNlZG9uaWEK4pqhIDIg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
 
-vless://ab92c3c2-8ffa-4818-a54b-d901b00e348b@89.185.82.138:443?flow=xtls-rprx-vision&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&security=reality&sid=6ba85179&sni=kinoklub-20261201.poiskfilma.org&fp=firefox#🌍 North Macedonia | Global Connectivity So... 1
-vless://ab92c3c2-8ffa-4818-a54b-d901b00e348b@89.185.82.138:443?flow=xtls-rprx-vision&security=reality&sni=kinoklub-20261201.poiskfilma.org&fp=firefox&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&sid=6ba85179&encryption=none&type=tcp#🌍 North Macedonia | Global Connectivity So... 2
-vless://ab92c3c2-8ffa-4818-a54b-d901b00e348b@89.185.82.138:443?flow=xtls-rprx-vision&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&security=reality&sid=6ba85179&sni=kinoklub-20261201.poiskfilma.org&fp=edge#🌍 North Macedonia | Global Connectivity So... 3
-vless://ab92c3c2-8ffa-4818-a54b-d901b00e348b@89.185.82.138:443?flow=xtls-rprx-vision&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&security=reality&sid=6ba85179&sni=kinoklub-20261201.poiskfilma.org&fp=safari#🌍 North Macedonia | Global Connectivity So... 4
-vless://ab92c3c2-8ffa-4818-a54b-d901b00e348b@89.185.82.138:443?flow=xtls-rprx-vision&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&security=reality&sid=6ba85179&sni=kinoklub-20261201.poiskfilma.org&fp=ios#🌍 North Macedonia | Global Connectivity So... 5
-vless://ab92c3c2-8ffa-4818-a54b-d901b00e348b@89.185.82.138:443?flow=xtls-rprx-vision&security=reality&sni=kinoklub-20261201.poiskfilma.org&fp=firefox&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&sid=6ba85179#🌍 North Macedonia | Global Connectivity So... 6
+hysteria2://2b6935ab-328e-4689-82b2-5bb7a62e5166@153.52.146.11:443?alpn=h3&fp=firefox&sni=mk-hy2.static-s3.org#🌍 North Macedonia | AdaptGroup 1
+hysteria2://2b6935ab-328e-4689-82b2-5bb7a62e5166@153.52.146.11:443?alpn=h3&fp=firefox&sni=mk-hy2.static-s3.org#🌍 North Macedonia | AdaptGroup 2
