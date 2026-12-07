@@ -5,36 +5,36 @@
 #profile-web-page-url: https://bobivpn.netlify.app/
 #announce: base64:8J+HpvCfh6ogQm9iaVZQTiDigJQgVW5pdGVkIEFyYWIgRW1pcmF0ZXMK4pqhIDMzINC/0YDQvtCy0LXRgNC10L3QvdGL0YUg0YHQtdGA0LLQtdGA0L7Qsg==
 
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@blob.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=blob.plumstatic.com&fp=chrome#🇦🇪 United Arab Emirates | Melbikomas UAB 1
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@static.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=static.plumstatic.com#🇦🇪 United Arab Emirates | Melbikomas UAB 2
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@blob.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=blob.plumstatic.com#🇦🇪 United Arab Emirates | Melbikomas UAB 3
-vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@static.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=static.plumstatic.com&fp=chrome#🇦🇪 United Arab Emirates | Melbikomas UAB 4
-vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#🇦🇪 United Arab Emirates | Melbikomas UAB 5
-vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?security=none&type=ws&path=%2Fvless&host=95.174.68.188&sni=95.174.68.188#🇦🇪 United Arab Emirates | Melbikomas UAB 6
-vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?&security=false&fp=chrome&type=ws&headerType=none&host=95.174.68.188&path=%2Fvless#🇦🇪 United Arab Emirates | Melbikomas UAB 7
-vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?host=95.174.68.188&path=%2Fvless&security=none&type=ws#🇦🇪 United Arab Emirates | Melbikomas UAB 8
-vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?path=%2Fvless&security=none&type=ws#🇦🇪 United Arab Emirates | Melbikomas UAB 9
-vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?type=ws&security=false&path=/vless&fp=chrome#🇦🇪 United Arab Emirates | Melbikomas UAB 10
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.130.140:443?security=reality&encryption=none&pbk=nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ae1.nfnpx.online&sid=eda3fdbedf69a6a3#🇦🇪 United Arab Emirates | H2nexus Cloud Services... 1
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.130.140:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=ae1.nfnpx.online&fp=chrome&pbk=nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo&sid=eda3fdbedf69a6a3&packetEncoding=xudp#🇦🇪 United Arab Emirates | H2nexus Cloud Services... 2
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.130.140:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ae1.nfnpx.online&fp=chrome&pbk=nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo&sid=eda3fdbedf69a6a3&spx=/#🇦🇪 United Arab Emirates | H2nexus Cloud Services... 3
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@blob.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=blob.plumstatic.com#🇦🇪 United Arab Emirates | Melbikomas UAB 1
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@static.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=static.plumstatic.com&fp=chrome#🇦🇪 United Arab Emirates | Melbikomas UAB 2
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@blob.plumstatic.com:443?security=tls&type=ws&path=%2Fws&sni=blob.plumstatic.com&fp=chrome#🇦🇪 United Arab Emirates | Melbikomas UAB 3
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@static.plumstatic.com:443?type=ws&path=%2Fws&security=tls&sni=static.plumstatic.com#🇦🇪 United Arab Emirates | Melbikomas UAB 4
+vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?&security=false&fp=chrome&type=ws&headerType=none&host=95.174.68.188&path=%2Fvless#🇦🇪 United Arab Emirates | Melbikomas UAB 5
+vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?host=95.174.68.188&path=%2Fvless&security=none&type=ws#🇦🇪 United Arab Emirates | Melbikomas UAB 6
+vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?security=none&type=ws&path=%2Fvless&host=95.174.68.188&sni=95.174.68.188#🇦🇪 United Arab Emirates | Melbikomas UAB 7
+vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#🇦🇪 United Arab Emirates | Melbikomas UAB 8
+vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#🇦🇪 United Arab Emirates | Melbikomas UAB 9
+vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?security=none&type=ws&path=%2Fvless#🇦🇪 United Arab Emirates | Melbikomas UAB 10
 vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?path=%2Fvless&security=none&sni=95.174.68.188&type=ws#🇦🇪 United Arab Emirates | Melbikomas UAB 11
-vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?security=none&type=ws&path=%2Fvless&host=95.174.68.188&packetEncoding=xudp#🇦🇪 United Arab Emirates | Melbikomas UAB 12
-vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#🇦🇪 United Arab Emirates | Melbikomas UAB 13
-vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?security=none&type=ws&path=%2Fvless#🇦🇪 United Arab Emirates | Melbikomas UAB 14
-vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#🇦🇪 United Arab Emirates | Melbikomas UAB 15
-vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?path=%2Fvless&security=none&sni=95.174.68.188&type=ws#🇦🇪 United Arab Emirates | Melbikomas UAB 16
-vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?fp=unsafe&host=95.174.68.188&path=%2Fvless&security=none&sni=95.174.68.188&type=ws#🇦🇪 United Arab Emirates | Melbikomas UAB 17
+vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?type=ws&security=false&path=/vless&fp=chrome#🇦🇪 United Arab Emirates | Melbikomas UAB 12
+vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?fp=unsafe&host=95.174.68.188&path=%2Fvless&security=none&sni=95.174.68.188&type=ws#🇦🇪 United Arab Emirates | Melbikomas UAB 13
+vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?path=%2Fvless&security=none&type=ws#🇦🇪 United Arab Emirates | Melbikomas UAB 14
+vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?path=%2Fvless&security=none&sni=95.174.68.188&type=ws#🇦🇪 United Arab Emirates | Melbikomas UAB 15
+vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#🇦🇪 United Arab Emirates | Melbikomas UAB 16
+vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?security=none&type=ws&path=%2Fvless&host=95.174.68.188&packetEncoding=xudp#🇦🇪 United Arab Emirates | Melbikomas UAB 17
 vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🇦🇪 United Arab Emirates | Oracle 1
-vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?&security=false&fp=chrome&type=ws&headerType=none&host=uae.unixzone.us&path=%2F#🇦🇪 United Arab Emirates | Oracle 2
-vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?fp=unsafe&host=uae.unixzone.us&path=%2F&security=none&type=ws#🇦🇪 United Arab Emirates | Oracle 3
-vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🇦🇪 United Arab Emirates | Oracle 4
+vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🇦🇪 United Arab Emirates | Oracle 2
+vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?security=none&type=ws&path=%2F&host=uae.unixzone.us&packetEncoding=xudp&sni=uae.unixzone.us#🇦🇪 United Arab Emirates | Oracle 3
+vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?fp=unsafe&host=uae.unixzone.us&path=%2F&security=none&type=ws#🇦🇪 United Arab Emirates | Oracle 4
 vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?&packet-encoding=xudp&type=ws&headerType=none&host=uae.unixzone.us&path=%2F#🇦🇪 United Arab Emirates | Oracle 5
-vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🇦🇪 United Arab Emirates | Oracle 6
-vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?fp=firefox&host=uae.unixzone.us&path=%2F&security=none&type=ws#🇦🇪 United Arab Emirates | Oracle 7
-vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?type=ws&sni=uae.unixzone.us#🇦🇪 United Arab Emirates | Oracle 8
-vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?fp=chrome&host=uae.unixzone.us&path=%2F&security=false&type=ws#🇦🇪 United Arab Emirates | Oracle 9
-vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?encryption=none&security=&type=ws#🇦🇪 United Arab Emirates | Oracle 10
-vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?fp=random&security=none&type=ws#🇦🇪 United Arab Emirates | Oracle 11
-vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?encryption=none&security=none&fp=chrome&type=ws&host=uae.unixzone.us&path=%2F#🇦🇪 United Arab Emirates | Oracle 12
-vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?fp=firefox&host=uae.unixzone.us&path=%2F&security=none&type=ws#🇦🇪 United Arab Emirates | Oracle 13
-vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?security=none&type=ws&path=%2F&host=uae.unixzone.us&packetEncoding=xudp&sni=uae.unixzone.us#🇦🇪 United Arab Emirates | Oracle 14
-vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?security=none&type=ws&path=/&host=uae.unixzone.us&packetEncoding=xudp&encryption=none#🇦🇪 United Arab Emirates | Oracle 15
-vless://edbe36cb-e322-4e10-ad34-36e6ea72c543@82.148.240.236:443?flow=xtls-rprx-vision&security=reality&sni=sjneqco9y9.assetgrid.space&fp=firefox&pbk=fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA#🇦🇪 United Arab Emirates | Zenlayer Inc 1
+vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?fp=firefox&host=uae.unixzone.us&path=%2F&security=none&type=ws#🇦🇪 United Arab Emirates | Oracle 6
+vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?encryption=none&security=none&fp=chrome&type=ws&host=uae.unixzone.us&path=%2F#🇦🇪 United Arab Emirates | Oracle 7
+vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?encryption=none&security=&type=ws#🇦🇪 United Arab Emirates | Oracle 8
+vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?fp=firefox&host=uae.unixzone.us&path=%2F&security=none&type=ws#🇦🇪 United Arab Emirates | Oracle 9
+vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?fp=chrome&path=%2F&security=false&type=ws#🇦🇪 United Arab Emirates | Oracle 10
+vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?security=none&type=ws&path=/&host=uae.unixzone.us&packetEncoding=xudp&encryption=none#🇦🇪 United Arab Emirates | Oracle 11
+vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?&security=false&fp=chrome&type=ws&headerType=none&host=uae.unixzone.us&path=%2F#🇦🇪 United Arab Emirates | Oracle 12
+vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?fp=chrome&host=uae.unixzone.us&path=%2F&security=false&type=ws#🇦🇪 United Arab Emirates | Oracle 13

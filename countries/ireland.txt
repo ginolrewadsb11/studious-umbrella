@@ -3,13 +3,6 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HrvCfh6ogQm9iaVZQTiDigJQgSXJlbGFuZArimqEgOCDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
+#announce: base64:8J+HrvCfh6ogQm9iaVZQTiDigJQgSXJlbGFuZArimqEgMSDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-vless://bf14dc50-e9f2-49fd-8642-620446edeafb@5.157.30.3:8443?encryption=none&host=v6-95o.pages.dev&path=%2F&security=tls&sni=v6-95o.pages.dev&type=ws&fp=safari#🇮🇪 Ireland | Cloudflare, 1
-vless://bf14dc50-e9f2-49fd-8642-620446edeafb@5.157.30.3:8443?encryption=none&host=v6-95o.pages.dev&path=%2F&security=tls&sni=v6-95o.pages.dev&type=ws&fp=ios#🇮🇪 Ireland | Cloudflare, 2
-vless://bf14dc50-e9f2-49fd-8642-620446edeafb@5.157.30.3:8443?encryption=none&host=v6-95o.pages.dev&path=%2F&security=tls&sni=v6-95o.pages.dev&type=ws&fp=edge#🇮🇪 Ireland | Cloudflare, 3
-vless://bf14dc50-e9f2-49fd-8642-620446edeafb@5.157.30.3:8443?encryption=none&host=v6-95o.pages.dev&path=%2F&security=tls&sni=v6-95o.pages.dev&type=ws&fp=firefox#🇮🇪 Ireland | Cloudflare, 4
-vless://81d0613c-8ffe-4771-bc1a-0a04224e8fc0@168.113.254.32:443?encryption=none&flow=xtls-rprx-vision&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&security=reality&sid=a9dc98a7dc87a7dc&sni=sopelka.yandex-api.com&type=tcp&fp=edge#🇮🇪 Ireland | Interkvm Host SRL 1
-vless://81d0613c-8ffe-4771-bc1a-0a04224e8fc0@168.113.254.32:443?encryption=none&flow=xtls-rprx-vision&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&security=reality&sid=a9dc98a7dc87a7dc&sni=sopelka.yandex-api.com&type=tcp&fp=safari#🇮🇪 Ireland | Interkvm Host SRL 2
-vless://81d0613c-8ffe-4771-bc1a-0a04224e8fc0@168.113.254.32:443?encryption=none&flow=xtls-rprx-vision&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&security=reality&sid=a9dc98a7dc87a7dc&sni=sopelka.yandex-api.com&type=tcp&fp=ios#🇮🇪 Ireland | Interkvm Host SRL 3
-vless://81d0613c-8ffe-4771-bc1a-0a04224e8fc0@168.113.254.32:443?encryption=none&flow=xtls-rprx-vision&pbk=_qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ&security=reality&sid=a9dc98a7dc87a7dc&sni=sopelka.yandex-api.com&type=tcp&fp=firefox#🇮🇪 Ireland | Interkvm Host SRL 4
+vless://bf14dc50-e9f2-49fd-8642-620446edeafb@5.157.30.3:8443?security=tls&type=ws&path=%2F&host=v6-95o.pages.dev&packetEncoding=xudp&sni=v6-95o.pages.dev&fp=chrome&encryption=none#🇮🇪 Ireland | Cloudflare, 1
