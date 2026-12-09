@@ -3,7 +3,8 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HsPCfh78gQm9iaVZQTiDigJQgS2F6YWtoc3RhbgrimqEgMiDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
+#announce: base64:8J+HsPCfh78gQm9iaVZQTiDigJQgS2F6YWtoc3RhbgrimqEgMyDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@194.87.138.206:443?security=reality&encryption=none&sni=kz4.nfnpx.online&fp=firefox&pbk=dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418&sid=c47eebaddf019503&flow=xtls-rprx-vision#🇰🇿 Kazakhstan | Cloudflare, 1
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@194.87.138.206:443?security=reality&flow=xtls-rprx-vision&pbk=dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418&sid=c47eebaddf019503&fp=firefox&packet-encoding=xudp&sni=kz4.nfnpx.online&type=tcp&headerType=none&host=kz4.nfnpx.online&path=%2F#🇰🇿 Kazakhstan | Cloudflare, 1
+vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@194.87.138.206:443?security=reality&encryption=none&sni=kz4.nfnpx.online&fp=firefox&pbk=dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418&sid=c47eebaddf019503&flow=xtls-rprx-vision#🇰🇿 Kazakhstan | JSC "TIMEWEB" 1
 vless://9f8eb995-e392-41e8-94c4-ba8d84c96030@185.224.210.89:443?encryption=none&security=reality&sni=google.com&fp=chrome&pbk=UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg&sid=31&packetEncoding=xudp#🇰🇿 Kazakhstan | Newserverlife 1
