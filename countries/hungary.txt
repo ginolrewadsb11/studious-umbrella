@@ -3,9 +3,6 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HrfCfh7ogQm9iaVZQTiDigJQgSHVuZ2FyeQrimqEgNCDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
+#announce: base64:8J+HrfCfh7ogQm9iaVZQTiDigJQgSHVuZ2FyeQrimqEgMSDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-vless://f418674e-f518-4318-8ff9-e10000000046@172.67.131.125:2083?headerType=none&host=smart-edge-424.arti98399-1905.workers.dev&path=%2Fsync&security=tls&sni=smart-edge-424.arti98399-1905.workers.dev&type=ws&fp=firefox#🇭🇺 Hungary | ATW Internet Kft. 1
-vless://f418674e-f518-4318-8ff9-e10000000046@172.67.131.125:2083?headerType=none&host=smart-edge-424.arti98399-1905.workers.dev&path=%2Fsync&security=tls&sni=smart-edge-424.arti98399-1905.workers.dev&type=ws&fp=ios#🇭🇺 Hungary | ATW Internet Kft. 2
-vless://f418674e-f518-4318-8ff9-e10000000046@172.67.131.125:2083?headerType=none&host=smart-edge-424.arti98399-1905.workers.dev&path=%2Fsync&security=tls&sni=smart-edge-424.arti98399-1905.workers.dev&type=ws&fp=edge#🇭🇺 Hungary | ATW Internet Kft. 3
-vless://f418674e-f518-4318-8ff9-e10000000046@172.67.131.125:2083?headerType=none&host=smart-edge-424.arti98399-1905.workers.dev&path=%2Fsync&security=tls&sni=smart-edge-424.arti98399-1905.workers.dev&type=ws&fp=safari#🇭🇺 Hungary | ATW Internet Kft. 4
+hysteria2://e9f17148-463c-4db7-a5e5-335b370a4013@bud1.xnodestream.com:443?alpn=h3&sni=bud1.xnodestream.com#🇭🇺 Hungary | Magyar Telekom plc. 1
