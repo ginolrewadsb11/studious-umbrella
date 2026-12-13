@@ -5,6 +5,6 @@
 #profile-web-page-url: https://bobivpn.netlify.app/
 #announce: base64:8J+HsPCfh78gQm9iaVZQTiDigJQgS2F6YWtoc3RhbgrimqEgMyDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-vless://2a5c2d4c-ff80-4a97-8dff-2649d68dd29f@kzws.moordox.com:443?encryption=none&type=ws&security=tls&sni=kzws.moordox.com&fp=firefox&alpn=http/1.1&path=/api/bhjz9yn06tzjnj312oxkd1gso4k444y4#🇰🇿 Kazakhstan | IP NBI 1
-vless://9f8eb995-e392-41e8-94c4-ba8d84c96030@185.224.210.89:443?security=reality&encryption=none&pbk=UU7hcNUwPvm1KMcQ3bo2zJKN1bL6UoQu8i3Rqk8zpCg&headerType=none&fp=chrome&type=tcp&sni=google.com&sid=31#🇰🇿 Kazakhstan | Newserverlife 1
-vless://24abfa5d-3b0f-4058-bca1-128f41c9a132@5.180.54.96:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=1kz3vk.virtual-network.lol&fp=firefox&alpn=h2%2Chttp/1.1#🇰🇿 Kazakhstan | NLS Kazakhstan 1
+vmess://eyJhZGQiOiAiMzguMTA3LjIzNC41NyIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIzOC4xMDcuMjM0LjU3IiwgImlkIjogIjU2N2Y0YmU1LTEyYWItNDJlMS1iOGQ5LWRiNmZkMWZkZDMxYyIsICJuYW1lIjogInYyZ28gfCDwn4ew8J+HvyBLWiB8IFZNRVNTIHwgNjIiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL3ZtZXNzLyIsICJwb3J0IjogODAsICJwcyI6IktpbmdvIHBpbmcgMjQ4MCIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICJub25lIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ==#🇰🇿 Kazakhstan | Newserverlife 1
+vmess://eyJhZGQiOiAiMzguMTA3LjIzNC41NyIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIzOC4xMDcuMjM0LjU3IiwgImlkIjogIjU2N2Y0YmU1LTEyYWItNDJlMS1iOGQ5LWRiNmZkMWZkZDMxYyIsICJuYW1lIjogInYyZ28gfCDwn4ew8J+HvyBLWiB8IFZNRVNTIHwgNjIiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL3ZtZXNzLyIsICJwb3J0IjogODAsICJwcyI6ICLwn4+z77iPIFNoYXRha1ZQTiA2NDE2MDkiLCAic2N5IjogImF1dG8iLCAic25pIjogIiIsICJ0bHMiOiAibm9uZSIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=#🇰🇿 Kazakhstan | Newserverlife 2
+vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?security=tls&type=ws&path=%2Fvless%2F&packetEncoding=xudp&sni=3h-kazakhstan1.09vpn.com&fp=chrome#🇰🇿 Kazakhstan | Newserverlife 3
