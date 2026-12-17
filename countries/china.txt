@@ -3,6 +3,7 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+MjSBCb2JpVlBOIOKAlCBDaGluYQrimqEgMSDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
+#announce: base64:8J+MjSBCb2JpVlBOIOKAlCBDaGluYQrimqEgMiDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-vless://2f094d48-7186-47ca-9e57-e977bbac3b08@eu120.cdn77.icu:20071?encryption=none&type=tcp&security=reality&sni=as16.cdn77.icu&pbk=EltWI8AOqkN8lMjRycweRRoFRah5hu6xiKtgBmQOdE8&sid=1ed136481e0ede74&fp=chrome#🌍 China | H2nexus Cloud Services... 1
+vless://8e04b005-5ad9-4526-a01c-f380d94fcb89@108.186.202.44:10029?type=raw&flow=xtls-rprx-vision&sni=www.apple.com&fp=chrome&security=reality&pbk=rT3Aoc2Uf-WseykUiwm5MiY-KyUa83ZGWQgOasmEgkk&sid=a1b2c3d4#🌍 China | Cloudflare, 1
+vless://8e04b005-5ad9-4526-a01c-f380d94fcb89@108.186.202.44:10029?type=raw&flow=xtls-rprx-vision&sni=www.apple.com&fp=chrome&security=reality&pbk=rT3Aoc2Uf-WseykUiwm5MiY-KyUa83ZGWQgOasmEgkk&sid=a1b2c3d4#🌍 China | Cloudflare, 2

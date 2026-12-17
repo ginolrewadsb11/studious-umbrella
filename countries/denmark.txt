@@ -3,8 +3,6 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HqfCfh7AgQm9iaVZQTiDigJQgRGVubWFyawrimqEgMyDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
+#announce: base64:8J+HqfCfh7AgQm9iaVZQTiDigJQgRGVubWFyawrimqEgMSDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@app-sh-7.worlds-aii-agents.com:443?security=reality&encryption=none&pbk=GnIV0KVHckubDw_zB4XSHByKPfH6sj_ojBmCYtF-KGk&headerType=&fp=randomized&type=tcp&flow=xtls-rprx-vision&sni=assets-sh-7.worlds-aii-agents.com&sid=05c64cfb7602db7f#🇩🇰 Denmark | SERV.HOST GROUP LTD 1
-vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@app-sh-7.worlds-aii-agents.com:443?&security=reality&flow=xtls-rprx-vision&pbk=GnIV0KVHckubDw_zB4XSHByKPfH6sj_ojBmCYtF-KGk&sid=05c64cfb7602db7f&fp=randomized&sni=assets-sh-7.worlds-aii-agents.com&type=tcp&headerType=none&host=assets-sh-7.worlds-aii-agents.com&path=%2F#🇩🇰 Denmark | SERV.HOST GROUP LTD 2
-vless://08af031d-a1a8-4e1c-be3b-f99c89d428b3@app-sh-7.worlds-aii-agents.com:443?security=reality&encryption=none&pbk=GnIV0KVHckubDw_zB4XSHByKPfH6sj_ojBmCYtF-KGk&headerType=none&fp=randomized&type=tcp&flow=xtls-rprx-vision&sni=assets-sh-7.worlds-aii-agents.com&sid=05c64cfb7602db7f#🇩🇰 Denmark | SERV.HOST GROUP LTD 3
+vmess://eyJhZGQiOiAiMTQ5Ljg4LjEwOS4yIiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAxMjcwLCAicHMiOiJLaW5nbyBwaW5nIDMzMTkiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJuYW1lIjogInYyZ28gfCDwn4ep8J+HsCBESyB8IFZNRVNTIHwgMjE0In0=#🇩🇰 Denmark | Datacamp 1
