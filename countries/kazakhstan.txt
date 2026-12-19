@@ -3,8 +3,7 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HsPCfh78gQm9iaVZQTiDigJQgS2F6YWtoc3RhbgrimqEgMyDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
+#announce: base64:8J+HsPCfh78gQm9iaVZQTiDigJQgS2F6YWtoc3RhbgrimqEgMiDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-vless://e75aa25b-774c-4631-80a1-7fa08a3ff95e@89.19.221.63:443?flow=xtls-rprx-vision&security=reality&sni=kz.tsukicloud.com&pbk=JCRDQwPABZcAXkCVRKG1KmXR_RccMXu-uEHzMs2_fAA&sid=3546d6dbe98ad15d&fp=firefox#🇰🇿 Kazakhstan | G-Core Labs S.A. 1
-vless://e75aa25b-774c-4631-80a1-7fa08a3ff95e@89.19.221.63:443?flow=xtls-rprx-vision&security=reality&sni=kz.tsukicloud.com&pbk=JCRDQwPABZcAXkCVRKG1KmXR_RccMXu-uEHzMs2_fAA&sid=3546d6dbe98ad15d&fp=ios#🇰🇿 Kazakhstan | G-Core Labs S.A. 2
-vless://e75aa25b-774c-4631-80a1-7fa08a3ff95e@89.19.221.63:443?flow=xtls-rprx-vision&security=reality&sni=kz.tsukicloud.com&pbk=JCRDQwPABZcAXkCVRKG1KmXR_RccMXu-uEHzMs2_fAA&sid=3546d6dbe98ad15d&fp=safari#🇰🇿 Kazakhstan | G-Core Labs S.A. 3
+vless://2424febb-43cb-488d-bdd1-401e923c8e48@38.107.234.57:8443?encryption=none&security=tls&sni=3h-kazakhstan1.09vpn.com&type=ws&path=/vless/&packetEncoding=xudp#🇰🇿 Kazakhstan | Newserverlife 1
+vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?encryption=none&security=tls&sni=3h-kazakhstan1.09vpn.com&fp=chrome&type=ws&path=/vless/&packetEncoding=xudp#🇰🇿 Kazakhstan | Newserverlife 2
