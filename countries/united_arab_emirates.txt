@@ -3,7 +3,10 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HpvCfh6ogQm9iaVZQTiDigJQgVW5pdGVkIEFyYWIgRW1pcmF0ZXMK4pqhIDIg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
+#announce: base64:8J+HpvCfh6ogQm9iaVZQTiDigJQgVW5pdGVkIEFyYWIgRW1pcmF0ZXMK4pqhIDUg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
 
-vless://33bee56c-5708-417d-8f4a-2c132601a033@18.66.102.11:443?type=ws&security=tls&fp=chrome&sni=d1qgbph83a8fw2.cloudfront.net&host=d1qgbph83a8fw2.cloudfront.net#🇦🇪 United Arab Emirates | M247 Europe 1
+vless://33bee56c-5708-417d-8f4a-2c132601a033@18.66.102.11:443?encryption=none&security=tls&sni=d1qgbph83a8fw2.cloudfront.net&alpn=http/1.1&fp=chrome&type=ws&host=d1qgbph83a8fw2.cloudfront.net&path=/&packetEncoding=xudp#🇦🇪 United Arab Emirates | M247 Europe 1
+vless://33bee56c-5708-417d-8f4a-2c132601a033@18.66.102.11:443?encryption=none&security=tls&sni=d1qgbph83a8fw2.cloudfront.net&type=ws&host=d1qgbph83a8fw2.cloudfront.net&path=/&packetEncoding=xudp#🇦🇪 United Arab Emirates | M247 Europe Infra 1
+vless://33bee56c-5708-417d-8f4a-2c132601a033@18.66.102.11:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=d1qgbph83a8fw2.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=d1qgbph83a8fw2.cloudfront.net#🇦🇪 United Arab Emirates | M247 Europe Infra 2
 vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#🇦🇪 United Arab Emirates | Melbikomas UAB 1
+vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#🇦🇪 United Arab Emirates | Melbikomas UAB 2
