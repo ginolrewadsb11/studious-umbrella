@@ -3,27 +3,22 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+Ht/Cfh7ogQm9iaVZQTiDigJQgUnVzc2lhCuKaoSAyMiDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
+#announce: base64:8J+Ht/Cfh7ogQm9iaVZQTiDigJQgUnVzc2lhCuKaoSAxNyDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-vless://110bbb92-bdb1-4970-8989-7b2c6e5a1762@159.194.229.179:443?flow=xtls-rprx-vision&fp=firefox&pbk=zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno&security=reality&sid=00000000&sni=static.rutube.ru&type=tcp#🇷🇺 Russia | Beget 1
-vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@172.67.67.89:2053?encryption=none&security=tls&sni=smallyak.com&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com#🇷🇺 Russia | Moscow region 1
-vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@104.17.145.145:2053?encryption=none&security=tls&sni=smallyak.com&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com#🇷🇺 Russia | Moscow region 2
-vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@104.26.14.111:2053?encryption=none&security=tls&sni=smallyak.com&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com#🇷🇺 Russia | Moscow region 3
-vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&fp=firefox&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws#🇷🇺 Russia | Moscow region 4
-vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws&fp=safari#🇷🇺 Russia | Moscow region 5
-vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws#🇷🇺 Russia | Moscow region 6
-vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&fp=qq&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws#🇷🇺 Russia | Moscow region 7
-vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&fp=chrome&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws#🇷🇺 Russia | Moscow region 8
-vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http/1.1&encryption=none&fp=ios&host=smallyak.com&path=/api/v2/events&security=tls&sni=smallyak.com&type=ws#🇷🇺 Russia | Moscow region 9
-vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&path=%2Fapi%2Fv2%2Fevents&sni=smallyak.com&fp=ios#🇷🇺 Russia | Moscow region 10
-vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&sni=smallyak.com&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com&fp=firefox#🇷🇺 Russia | Moscow region 11
-vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@static.stream.play.rounted.cc:443?type=ws&security=tls&sni=static.stream.play.rounted.cc&alpn=http%2F1.1&path=%2Fedge%2Fnode8%2Fpush&fp=android#🇷🇺 Russia | NetCrafters OU 1
-vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@static.media.blog.systemd.stream:443?type=ws&security=tls&sni=static.media.blog.systemd.stream&alpn=http%2F1.1&path=%2Fstream%2Fvideo%2Fffmpeg&fp=edge#🇷🇺 Russia | NetCrafters OU 2
-vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@static.media.blog.systemd.stream:443?type=ws&security=tls&sni=static.media.blog.systemd.stream&alpn=http%2F1.1&path=%2Fstream%2Fvideo%2Fffmpeg&fp=chrome#🇷🇺 Russia | NetCrafters OU 3
-vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@static.stream.play.rounted.cc:443?type=ws&security=tls&sni=static.stream.play.rounted.cc&alpn=http%2F1.1&path=%2Fedge%2Fnode8%2Fpush&fp=safari#🇷🇺 Russia | NetCrafters OU 4
-vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@static.stream.play.rounted.cc:443?type=ws&security=tls&sni=static.stream.play.rounted.cc&alpn=http%2F1.1&path=%2Fedge%2Fnode8%2Fpush&fp=safari#🇷🇺 Russia | NetCrafters OU 5
-vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@static.stream.play.rounted.cc:443?type=ws&security=tls&sni=static.stream.play.rounted.cc&alpn=http%2F1.1&path=%2Fedge%2Fnode8%2Fpush&fp=qq#🇷🇺 Russia | NetCrafters OU 6
-vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@static.media.blog.systemd.stream:443?type=ws&security=tls&sni=static.media.blog.systemd.stream&alpn=http%2F1.1&path=%2Fstream%2Fvideo%2Fffmpeg&fp=edge#🇷🇺 Russia | NetCrafters OU 7
-vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@watch.vr.nehtar.ru:443?type=ws&security=tls&sni=watch.vr.nehtar.ru&alpn=http%2F1.1&path=%2Fapi%2Fv4%2Fmedia%2Fsession&fp=chrome#🇷🇺 Russia | NetCrafters OU 8
-vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@watch.vr.nehtar.ru:443?type=ws&security=tls&sni=watch.vr.nehtar.ru&alpn=http%2F1.1&path=%2Fapi%2Fv4%2Fmedia%2Fsession&fp=qq#🇷🇺 Russia | NetCrafters OU 9
-vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@static.media.blog.systemd.stream:443?type=ws&security=tls&sni=static.media.blog.systemd.stream&alpn=http%2F1.1&path=%2Fstream%2Fvideo%2Fffmpeg&fp=qq#🇷🇺 Russia | NetCrafters OU 10
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@104.17.145.145:2053?encryption=none&security=tls&sni=smallyak.com&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com#🇷🇺 Russia | Moscow region 1
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@104.26.14.111:2053?encryption=none&security=tls&sni=smallyak.com&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com#🇷🇺 Russia | Moscow region 2
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http/1.1&encryption=none&fp=ios&host=smallyak.com&path=/api/v2/events&security=tls&sni=smallyak.com&type=ws#🇷🇺 Russia | Moscow region 3
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws#🇷🇺 Russia | Moscow region 4
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&fp=chrome&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws#🇷🇺 Russia | Moscow region 5
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&fp=ios&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws#🇷🇺 Russia | Moscow region 6
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http/1.1&encryption=none&fp=ios&host=smallyak.com&path=/api/v2/events&security=tls&sni=smallyak.com&type=ws#🇷🇺 Russia | Moscow region 7
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&fp=qq&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws#🇷🇺 Russia | Moscow region 8
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&fp=qq&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws#🇷🇺 Russia | Moscow region 9
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&fp=android&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws#🇷🇺 Russia | Moscow region 10
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http/1.1&encryption=none&fp=ios&host=smallyak.com&path=/api/v2/events&security=tls&sni=smallyak.com&type=ws#🇷🇺 Russia | Moscow region 11
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&fp=chrome&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws#🇷🇺 Russia | Moscow region 12
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@smallyak.com:2053?type=ws&security=tls&sni=smallyak.com&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fevents&host=smallyak.com&fp=firefox#🇷🇺 Russia | Moscow region 13
+vless://ecf8ecaa-2a11-43ac-93fb-8b02a11f4668@185.86.145.118:2053?alpn=http%2F1.1&encryption=none&fp=edge&host=smallyak.com&path=%2Fapi%2Fv2%2Fevents&security=tls&sni=smallyak.com&type=ws#🇷🇺 Russia | Moscow region 14
+vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@watch.vr.nehtar.ru:443?type=ws&security=tls&sni=watch.vr.nehtar.ru&alpn=http%2F1.1&path=%2Fapi%2Fv4%2Fmedia%2Fsession&fp=android#🇷🇺 Russia | NetCrafters OU 1
+vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@watch.vr.nehtar.ru:443?type=ws&security=tls&sni=watch.vr.nehtar.ru&alpn=http%2F1.1&path=%2Fapi%2Fv4%2Fmedia%2Fsession&fp=safari#🇷🇺 Russia | NetCrafters OU 2
+vless://6a3569da-fe30-4bbd-926f-f47658e4ddca@watch.vr.nehtar.ru:443?type=ws&security=tls&sni=watch.vr.nehtar.ru&alpn=http%2F1.1&path=%2Fapi%2Fv4%2Fmedia%2Fsession&fp=chrome#🇷🇺 Russia | NetCrafters OU 3
