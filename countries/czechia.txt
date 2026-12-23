@@ -3,18 +3,11 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HqPCfh78gQm9iaVZQTiDigJQgQ3plY2hpYQrimqEgMTMg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
+#announce: base64:8J+HqPCfh78gQm9iaVZQTiDigJQgQ3plY2hpYQrimqEgNiDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-vmess://eyJhZGQiOiAiOTEuMTQ2LjEyNC44IiwgImFpZCI6ICIwIiwgImFscG4iOiBudWxsLCAiZnAiOiBudWxsLCAiaG9zdCI6IG51bGwsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmFtZSI6ICJ2MmdvIHwg8J+HqPCfh78gQ1ogfCBWTUVTUyB8IDU0NyIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTI3MCwgInBzIjoiS2luZ28gcGluZyA1MzMxIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiBudWxsLCAidiI6IG51bGx9#🇨🇿 Czechia | Datacamp 1
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.16.130:19999#🇨🇿 Czechia | Datacamp 2
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@91.146.124.16:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#🇨🇿 Czechia | Datacamp 3
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.16.130:19999#🇨🇿 Czechia | Datacamp 4
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.118.19:443?security=tls&sni=api.visteno.site&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=ios#🇨🇿 Czechia | FDCservers.net 1
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.118.19:443?security=tls&sni=api.visteno.site&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=firefox#🇨🇿 Czechia | FDCservers.net 2
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.118.19:443?security=tls&sni=api.visteno.site&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=safari#🇨🇿 Czechia | FDCservers.net 3
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.118.19:443?security=tls&sni=api.visteno.site&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=edge#🇨🇿 Czechia | FDCservers.net 4
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.118.19:443?security=tls&sni=api.visteno.site&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=edge#🇨🇿 Czechia | FDCservers.net 5
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.118.19:443?security=tls&sni=api.visteno.site&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=chrome#🇨🇿 Czechia | FDCservers.net 6
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.118.19:443?security=tls&sni=api.visteno.site&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=safari#🇨🇿 Czechia | FDCservers.net 7
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.118.19:443?security=tls&sni=api.visteno.site&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=firefox#🇨🇿 Czechia | FDCservers.net 8
-vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.118.19:443?security=tls&sni=api.visteno.site&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=ios#🇨🇿 Czechia | FDCservers.net 9
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@91.146.124.16:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&encryption=none#🇨🇿 Czechia | Datacamp 1
+vmess://eyJhZGQiOiAiOTEuMTQ2LjEyNC44IiwgImFpZCI6ICIwIiwgImFscG4iOiBudWxsLCAiZnAiOiBudWxsLCAiaG9zdCI6IG51bGwsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmFtZSI6ICJ2MmdvIHwg8J+HqPCfh78gQ1ogfCBWTUVTUyB8IDU0NyIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTI3MCwgInBzIjogIvCfj7PvuI8gU2hhdGFrVlBOIDk3NzY1MyIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogbnVsbCwgInYiOiBudWxsfQ==#🇨🇿 Czechia | Datacamp 2
+vmess://eyJhZGQiOiAiOTEuMTQ2LjEyNC44IiwgImFpZCI6ICIwIiwgImFscG4iOiBudWxsLCAiZnAiOiBudWxsLCAiaG9zdCI6IG51bGwsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmFtZSI6ICJ2MmdvIHwg8J+HqPCfh78gQ1ogfCBWTUVTUyB8IDU0NyIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTI3MCwgInBzIjoiS2luZ28gcGluZyA1MzMxIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiBudWxsLCAidiI6IG51bGx9#🇨🇿 Czechia | Datacamp 3
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@91.146.124.16:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇨🇿 Czechia | Datacamp 4
+vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.118.19:443?sni=api.visteno.site&type=grpc&serviceName=r7Kp4mN9tQ2v&fp=chrome&security=tls#🇨🇿 Czechia | FDCservers.net 1
+vless://7b874035-5cb5-4942-9998-5789ff17462e@189.74.118.19:443?security=tls&sni=api.visteno.site&fp=firefox&type=grpc&serviceName=r7Kp4mN9tQ2v#🇨🇿 Czechia | FDCservers.net 2
