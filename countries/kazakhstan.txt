@@ -3,6 +3,7 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HsPCfh78gQm9iaVZQTiDigJQgS2F6YWtoc3RhbgrimqEgMSDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
+#announce: base64:8J+HsPCfh78gQm9iaVZQTiDigJQgS2F6YWtoc3RhbgrimqEgMiDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-vmess://eyJhZGQiOiIzOC4xMDcuMjM0LjU3IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJnb29nbGUuY29tIiwiaWQiOiI1NjdmNGJlNS0xMmFiLTQyZTEtYjhkOS1kYjZmZDFmZGQzMWMiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MvIiwicG9ydCI6IjgwIiwicHMiOiJLaW5nbyBwaW5nIDQ3MjAiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGhyb25lRXh0cmEiOiJ0eXBlPXdzJmhvc3Q9Z29vZ2xlLmNvbSZwYXRoPS92bWVzcy8iLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=#🇰🇿 Kazakhstan | Newserverlife 1
+vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?flow=xtls-rprx-vision&security=tls&sni=kz1.yndx-game.com&alpn=h2%2Chttp%2F1.1&fp=firefox#🇰🇿 Kazakhstan | NLS Kazakhstan 1
+vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=kz1.yndx-game.com#🇰🇿 Kazakhstan | NLS Kazakhstan 2
