@@ -3,12 +3,11 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HpvCfh6ogQm9iaVZQTiDigJQgVW5pdGVkIEFyYWIgRW1pcmF0ZXMK4pqhIDcg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
+#announce: base64:8J+HpvCfh6ogQm9iaVZQTiDigJQgVW5pdGVkIEFyYWIgRW1pcmF0ZXMK4pqhIDYg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
 
 vless://495b36e0-5743-4223-bf64-c910c5d41a45@95.174.68.18:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=xTLGeZ8bGEyKrtZayhufEZL3jnmmD6XQTkjL7A3TiGs&sid=c074ddac9d44e25d&encryption=none&type=tcp#🇦🇪 United Arab Emirates | Melbikomas UAB 1
 vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#🇦🇪 United Arab Emirates | Melbikomas UAB 2
 vless://495b36e0-5743-4223-bf64-c910c5d41a45@95.174.68.18:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=xTLGeZ8bGEyKrtZayhufEZL3jnmmD6XQTkjL7A3TiGs&sid=c074ddac9d44e25d&encryption=none&type=tcp#🇦🇪 United Arab Emirates | Melbikomas UAB 3
-vless://495b36e0-5743-4223-bf64-c910c5d41a45@95.174.68.18:443?flow=xtls-rprx-vision&security=reality&sni=www.ubuntu.com&fp=firefox&pbk=xTLGeZ8bGEyKrtZayhufEZL3jnmmD6XQTkjL7A3TiGs&sid=c074ddac9d44e25d&encryption=none&type=tcp#🇦🇪 United Arab Emirates | Melbikomas UAB 4
-vless://965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0@95.174.68.188:14430?sni=95.174.68.188&type=ws&host=95.174.68.188&path=/vless#🇦🇪 United Arab Emirates | Melbikomas UAB 5
-vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🇦🇪 United Arab Emirates | Oracle 1
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@jepn5keve.szf-797q4z0thq1j-node.552213.xyz:13105?flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&security=reality&sid=c6c33208&sni=makona.is&type=tcp#🇦🇪 United Arab Emirates | Oracle 1
 vless://39947382-3212-41c9-bc3a-589574ac8b23@84.235.244.108:22573?sni=uae.unixzone.us&type=ws&host=uae.unixzone.us&path=/#🇦🇪 United Arab Emirates | Oracle 2
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@wtsvq1kce.szf-797q4z0thq1j-node.552213.xyz:13105?flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&security=reality&sid=c6c33208&sni=makona.is&type=tcp#🇦🇪 United Arab Emirates | Oracle 3
