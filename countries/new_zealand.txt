@@ -3,16 +3,15 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+MjSBCb2JpVlBOIOKAlCBOZXcgWmVhbGFuZArimqEgMTEg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
+#announce: base64:8J+MjSBCb2JpVlBOIOKAlCBOZXcgWmVhbGFuZArimqEgMTAg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.241.36.7:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#🌍 New Zealand | Datacamp 1
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.241.36.7:52014?security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#🌍 New Zealand | Datacamp 2
-vmess://eyJhZGQiOiAiMTUxLjI0MS4zNi42IiwgImFpZCI6ICIwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuYW1lIjogInYyZ28gfCDwn4em8J+HqiBBRSB8IFZNRVNTIHwgMjc3IiwgIm5ldCI6ICJ0Y3AiLCAicG9ydCI6IDExMzcxLCAicHMiOiJLaW5nbyBwaW5nIDYxODEiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICIiLCAidiI6ICIyIn0=#🌍 New Zealand | Datacamp 3
-vmess://eyJhZGQiOiAiMTUxLjI0MS4zNi4xNSIsICJhaWQiOiAiMCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwb3J0IjogMTEzNzEsICJwcyI6ICLwn4+z77iPIFNoYXRha1ZQTiA3NzY4NzgiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICIiLCAidiI6ICIyIiwgIm5hbWUiOiAidjJnbyB8IPCfh6bwn4eqIEFFIHwgVk1FU1MgfCAyNzAifQ==#🌍 New Zealand | Datacamp 4
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.241.36.16:52014?security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#🌍 New Zealand | Datacamp 5
-vmess://eyJhZGQiOiAiMTUxLjI0MS4zNi4xNSIsICJhaWQiOiAiMCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwb3J0IjogMTEzNzEsICJwcyI6IktpbmdvIHBpbmcgNjE4MCIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogIiIsICJ2IjogIjIiLCAibmFtZSI6ICJ2MmdvIHwg8J+HpvCfh6ogQUUgfCBWTUVTUyB8IDI3MCJ9#🌍 New Zealand | Datacamp 6
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.36.18:19999#🌍 New Zealand | Datacamp 1
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.36.9:19999#🌍 New Zealand | Datacamp 2
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.241.36.16:52014?security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#🌍 New Zealand | Datacamp 3
+vmess://eyJhZGQiOiAiMTUxLjI0MS4zNi4xNSIsICJhaWQiOiAiMCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwb3J0IjogMTEzNzEsICJwcyI6IktpbmdvIHBpbmcgNTg0MSIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAieG1maGxweS5jb20iLCAidGxzIjogInRscyIsICJ0eXBlIjogIiIsICJ2IjogIjIiLCAibmFtZSI6ICJ2MmdvIHwg8J+HpvCfh6ogQUUgfCBWTUVTUyB8IDYwNiJ9#🌍 New Zealand | Datacamp 4
+vmess://eyJhZGQiOiAiMTUxLjI0MS4zNi42IiwgImFpZCI6ICIwIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuYW1lIjogInYyZ28gfCDwn4em8J+HqiBBRSB8IFZNRVNTIHwgNjA3IiwgIm5ldCI6ICJ0Y3AiLCAicG9ydCI6IDExMzcxLCAicHMiOiJLaW5nbyBwaW5nIDU4NDIiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICIiLCAidiI6ICIyIn0=#🌍 New Zealand | Datacamp 5
+vmess://eyJhZGQiOiAiMTUxLjI0MS4zNi4xNSIsICJhaWQiOiAiMCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwb3J0IjogMTEzNzEsICJwcyI6ICLwn4+z77iPIFNoYXRha1ZQTiAzNzIxODYiLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICIiLCAidiI6ICIyIiwgIm5hbWUiOiAidjJnbyB8IPCfh6bwn4eqIEFFIHwgVk1FU1MgfCAyNzAifQ==#🌍 New Zealand | Datacamp 6
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.241.36.9:19999#🌍 New Zealand | Datacamp 7
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.36.9:19999#🌍 New Zealand | Datacamp 8
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.36.18:19999#🌍 New Zealand | Datacamp 9
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.36.9:19999#🌍 New Zealand | Datacamp 10
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.36.9:19999#🌍 New Zealand | Datacamp 11
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@151.241.36.9:19999#🌍 New Zealand | Datacamp 9
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.241.36.7:52014?security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&type=tcp&flow=xtls-rprx-vision&packetEncoding=xudp&encryption=none#🌍 New Zealand | Datacamp 10
