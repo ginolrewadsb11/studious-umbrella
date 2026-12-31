@@ -3,6 +3,8 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+MjSBCb2JpVlBOIOKAlCBDaGluYQrimqEgMSDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
+#announce: base64:8J+MjSBCb2JpVlBOIOKAlCBDaGluYQrimqEgMyDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-vless://9983627b-bb13-483d-b789-05024496a239@104.18.231.170:8443?alpn=h2&encryption=none&host=tjc.ensf.top&path=/api/v1/tjc_payment_intent&security=tls&sni=tjc.ensf.top&type=ws#🌍 China | China Mobile communica... 1
+vless://9983627b-bb13-483d-b789-05024496a239@188.114.99.0:443?encryption=none&security=tls&type=ws&host=tjc.ensf.top&path=%2Fapi%2Fv1%2Ftjc_payment_intent&sni=tjc.ensf.top&alpn=http%2F1.1&fp=chrome&dialMode=Decoy222.auto.chatgpt.com#🌍 China | China Mobile communica... 1
+vless://9983627b-bb13-483d-b789-05024496a239@104.18.231.170:8443?alpn=h2&encryption=none&host=tjc.ensf.top&path=/api/v1/tjc_payment_intent&security=tls&sni=tjc.ensf.top&type=ws#🌍 China | China Mobile communica... 2
+vless://9983627b-bb13-483d-b789-05024496a239@188.114.99.0:443?encryption=none&security=tls&type=ws&host=tjc.ensf.top&path=%2Fapi%2Fv1%2Ftjc_payment_intent&sni=tjc.ensf.top&alpn=http%2F1.1&fp=chrome&dialMode=Decoy222.auto.chatgpt.com#🌍 China | China Mobile communica... 3
